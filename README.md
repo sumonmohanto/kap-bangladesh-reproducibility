@@ -74,3 +74,7 @@ No separate data or code license has been specified. Please contact the correspo
 ## Correspondence
 
 For questions about the dataset or analyses, contact the corresponding author of the manuscript.
+
+## Public repository
+
+The reproducibility package is publicly available at: https://github.com/sumonmohanto/kap-bangladesh-reproducibility
