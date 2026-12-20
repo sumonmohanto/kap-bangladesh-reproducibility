@@ -1,0 +1,4 @@
+x,y,spearman_rho,p_value,n
+knowledge_score,attitude_score,0.6038064786558932,6.14250650450215e-56,550
+knowledge_score,practice_score,0.5824874293806129,2.8069375581350136e-51,550
+attitude_score,practice_score,0.44715017113260364,2.1571858984056667e-28,550
